@@ -25,7 +25,7 @@ I started as a backend developer writing APIs, databases and queues, and learned
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img alt="Tech stack: Python, Go, Kotlin, Node.js, TypeScript, FastAPI, PostgreSQL, Redis, Kafka, Docker, Kubernetes, Terraform, Grafana, PyTorch, Hugging Face, evals" src="assets/stack-dark.svg">
+  <img alt="Tech stack: Python, Kotlin, Node.js, TypeScript, FastAPI, PostgreSQL, Redis, Kafka, Docker, Kubernetes, Grafana, PyTorch, Hugging Face, evals" src="assets/stack-dark.svg">
 </picture>
 
 <br>

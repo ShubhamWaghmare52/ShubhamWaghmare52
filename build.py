@@ -40,9 +40,9 @@ THEMES = {
 }
 
 STACK = [
-    ("Backend", ["Python", "Go", "Kotlin", "Node.js", "TypeScript", "FastAPI"]),
+    ("Backend", ["Python", "Kotlin", "Node.js", "TypeScript", "FastAPI"]),
     ("Data", ["PostgreSQL", "Redis", "Kafka"]),
-    ("Infra", ["Docker", "Kubernetes", "Terraform", "Grafana"]),
+    ("Infra", ["Docker", "Kubernetes", "Grafana"]),
     ("AI", ["PyTorch", "Hugging Face", "Evals"]),
 ]
 
